@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High-End Retouching | StudioLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    
+    <div class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Studio<span>Lens</span>.</a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#services" class="nav-link active">Services</a></li>
+                <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="height: 60vh; min-height: 500px;">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2000" alt="Retouch Hero">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-8">
+                    <div class="hero-content">
+                        <span class="section-subtitle" style="color: var(--accent-gold);">Service</span>
+                        <h1>High-End Retouching</h1>
+                        <p>Perfection is in the details. Advanced post-production, color grading, and skin retouching.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Before & After</span>
+                <h2>The Magic</h2>
+            </div>
+            
+            <div class="row">
+                <div class="col-12">
+                    <div class="ba-slider reveal" style="height: 600px;">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200" alt="Before" class="before-image">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200&sat=-100" alt="After" class="after-image">
+                        <div class="ba-handle">
+                            <div class="handle-line"></div>
+                            <div class="handle-circle"><i class="fas fa-arrows-alt-h"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header reveal" style="margin-top: 5rem;">
+                <span class="section-subtitle">Examples</span>
+                <h2>Retouched Portfolio</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=800" alt="Retouch 1">
+                    <div class="gallery-overlay"><h4>Skin Work</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800" alt="Retouch 2">
+                    <div class="gallery-overlay"><h4>Color Grade</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800" alt="Retouch 3">
+                    <div class="gallery-overlay"><h4>Composite</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container reveal">
+            <h2>Perfect Your Images</h2>
+            <p style="margin: 1.5rem 0 2.5rem;">Send us your RAW files and see the difference.</p>
+            <a href="index.html#contact" class="btn btn-primary magnetic-btn">Start Project</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 StudioLens. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Lightbox Image" class="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

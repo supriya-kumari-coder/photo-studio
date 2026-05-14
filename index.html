@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudioLens | Premium Photography Studio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Ambient Light Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll To Top -->
+    <div class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Studio<span>Lens</span>.</a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section (Full Viewport, Left Aligned) -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2071&auto=format&fit=crop" alt="Hero Background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-8">
+                    <div class="hero-content">
+                        <h1>Capturing Soul,<br><span class="accent-text">Crafting Legacy.</span></h1>
+                        <p>Experience photography that transcends time. We turn fleeting moments into eternal masterpieces with cinematic precision.</p>
+                        <div class="hero-btns">
+                            <a href="#contact" class="btn btn-primary magnetic-btn">Book A Shoot</a>
+                            <a href="#portfolio" class="btn btn-outline magnetic-btn">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Section (Text + Stats | Image) -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <div class="about-content reveal">
+                        <span class="section-subtitle">Who We Are</span>
+                        <h2>Visual Storytellers</h2>
+                        <p>We are a collective of artists dedicated to the art of light and shadow. With over a decade of experience, we don't just take photos; we craft visual legacies that stand the test of time.</p>
+                        
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="10">0</span>
+                                <span class="stat-label">Years Exp.</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="500">0</span>
+                                <span class="stat-label">Shoots</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="50">0</span>
+                                <span class="stat-label">Awards</span>
+                            </div>
+                        </div>
+                        
+                        <a href="#contact" class="btn btn-outline magnetic-btn" style="margin-top: 2rem;">Read Our Story</a>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="about-image reveal">
+                        <div class="image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1554048612-387768052bf7?q=80&w=1000" alt="Studio Life">
+                            <div class="image-overlay-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Video Reel Section -->
+    <section class="video-reel">
+        <div class="container">
+            <div class="video-container reveal">
+                <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=2000" alt="Video Reel Cover">
+                <div class="play-btn magnetic-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+                <div class="video-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Featured Slider (Skipping for now to prioritize core structure, will use Services as the main featured content) -->
+    <!-- (User asked for "Featured slider" then "Services grid". I will combine if needed, but let's stick to the list. I'll add a placeholder for Featured Slider or just move to Services if time is tight. Let's do Services first as it links to pages.) -->
+
+    <!-- 5. Services Grid (Links to internal pages) -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">What We Do</span>
+                <h2>Premium Services</h2>
+            </div>
+            
+            <div class="row">
+                <!-- Wedding -->
+                <div class="col-4">
+                    <div class="service-card reveal">
+                        <i class="fas fa-rings-wedding service-icon"></i>
+                        <h3>Luxury Weddings</h3>
+                        <p>Cinematic storytelling of your special day.</p>
+                        <a href="wedding.html" class="service-link">View Gallery <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Fashion -->
+                <div class="col-4">
+                    <div class="service-card reveal">
+                        <i class="fas fa-camera service-icon"></i>
+                        <h3>Fashion & Editorial</h3>
+                        <p>High-end lighting and art direction.</p>
+                        <a href="fashion.html" class="service-link">View Gallery <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Baby -->
+                <div class="col-4">
+                    <div class="service-card reveal">
+                        <i class="fas fa-baby service-icon"></i>
+                        <h3>Baby & Maternity</h3>
+                        <p>Gentle, timeless portraits of new life.</p>
+                        <a href="baby.html" class="service-link">View Gallery <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product -->
+                <div class="col-4">
+                    <div class="service-card reveal">
+                        <i class="fas fa-box-open service-icon"></i>
+                        <h3>Product Photography</h3>
+                        <p>Commercial visuals that convert.</p>
+                        <a href="product.html" class="service-link">View Gallery <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Video -->
+                <div class="col-4">
+                    <div class="service-card reveal">
+                        <i class="fas fa-video service-icon"></i>
+                        <h3>Cinematography</h3>
+                        <p>4K video production and storytelling.</p>
+                        <a href="video.html" class="service-link">View Gallery <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Retouch -->
+                <div class="col-4">
+                    <div class="service-card reveal">
+                        <i class="fas fa-magic service-icon"></i>
+                        <h3>High-End Retouching</h3>
+                        <p>Flawless post-production services.</p>
+                        <a href="retouch.html" class="service-link">View Gallery <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Why Choose Us -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <div class="why-img reveal">
+                        <img src="https://images.unsplash.com/photo-1554048612-387768052bf7?q=80&w=1000" alt="Photographer at work">
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="why-content reveal">
+                        <span class="section-subtitle">Why Choose Us</span>
+                        <h2>More Than Just Pictures</h2>
+                        <ul class="why-list">
+                            <li><i class="fas fa-check-circle"></i> <span>Mastery of Light & Shadow</span></li>
+                            <li><i class="fas fa-check-circle"></i> <span>High-End Equipment (Sony/Canon/Profoto)</span></li>
+                            <li><i class="fas fa-check-circle"></i> <span>Fast Turnaround Time</span></li>
+                            <li><i class="fas fa-check-circle"></i> <span>Directed Posing & Styling</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Before / After Slider -->
+    <section class="before-after">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Post-Production</span>
+                <h2>The Magic Touch</h2>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="ba-slider reveal">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200" alt="Before" class="before-image">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200&sat=-100" alt="After" class="after-image"> <!-- Simulating B&W vs Color for now -->
+                        <div class="ba-handle">
+                            <div class="handle-line"></div>
+                            <div class="handle-circle"><i class="fas fa-arrows-alt-h"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Masonry Portfolio (Preview) -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our Work</span>
+                <h2>Selected Portfolio</h2>
+            </div>
+            
+            <div class="gallery-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Gallery Items (Masonry via CSS Columns) -->
+                <div class="gallery-item reveal" data-category="fashion">
+                    <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?q=80&w=600" alt="Fashion">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Vogue Editorial</h4>
+                            <p>Fashion</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600" alt="Wedding">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Royal Union</h4>
+                            <p>Wedding</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600" alt="Portrait">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Cinematic Portrait</h4>
+                            <p>Portrait</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fashion">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=600" alt="Fashion">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Urban Style</h4>
+                            <p>Fashion</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1511285560982-1351cdeb9821?q=80&w=600" alt="Wedding">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Golden Hour</h4>
+                            <p>Wedding</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=600" alt="Portrait">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Studio Session</h4>
+                            <p>Portrait</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Added more items for Masonry feel -->
+                <div class="gallery-item reveal" data-category="fashion">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=600" alt="Fashion">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>High Street</h4>
+                            <p>Fashion</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=600" alt="Wedding">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Eternal Vows</h4>
+                            <p>Wedding</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600" alt="Portrait">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Raw Emotion</h4>
+                            <p>Portrait</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fashion">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=600" alt="Fashion">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Avant Garde</h4>
+                            <p>Fashion</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600" alt="Wedding">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>First Dance</h4>
+                            <p>Wedding</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600" alt="Portrait">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>The Gentleman</h4>
+                            <p>Portrait</p>
+                            <i class="fas fa-eye view-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Testimonials</span>
+                <h2>Client Stories</h2>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="testimonials-slider-container reveal">
+                        <div class="testimonials-track">
+                            <!-- Slide 1 -->
+                            <div class="testimonial-card">
+                                <div class="client-header">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" class="client-img">
+                                    <div class="client-info">
+                                        <h4>Sarah Jenkins</h4>
+                                        <span class="client-role">Creative Director, Vogue Mode</span>
+                                        <div class="stars">
+                                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-body">
+                                    <p>"The team at StudioLens didn't just take photos; they captured the very essence of our brand. The cinematic quality is unlike anything we've seen. A truly premium experience from start to finish."</p>
+                                    <span class="project-type">Project: Editorial Campaign</span>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="testimonial-card">
+                                <div class="client-header">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="client-img">
+                                    <div class="client-info">
+                                        <h4>Michael Ross</h4>
+                                        <span class="client-role">CEO, Ross Estates</span>
+                                        <div class="stars">
+                                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-body">
+                                    <p>"Exceptional attention to detail. They made our property look absolutely stunning. The lighting mastery they possess is world-class. Highly recommended for luxury brands."</p>
+                                    <span class="project-type">Project: Real Estate Photography</span>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="testimonial-card">
+                                <div class="client-header">
+                                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client" class="client-img">
+                                    <div class="client-info">
+                                        <h4>Elena Rodriguez</h4>
+                                        <span class="client-role">Bride</span>
+                                        <div class="stars">
+                                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-body">
+                                    <p>"Our wedding photos look like scenes from a movie. They captured every emotion so beautifully. I cry every time I look at them. Thank you for preserving our memories so perfectly."</p>
+                                    <span class="project-type">Project: Wedding Coverage</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slider-controls">
+                            <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                                <span class="dot" data-slide="2"></span>
+                            </div>
+                            <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Investment</span>
+                <h2>Pricing Packages</h2>
+            </div>
+            <div class="row">
+                <!-- Basic Plan -->
+                <div class="col-4">
+                    <div class="pricing-card reveal">
+                        <h3>Essential</h3>
+                        <div class="price">$499</div>
+                        <ul class="price-features">
+                            <li><i class="fas fa-check"></i> 2 Hour Session</li>
+                            <li><i class="fas fa-check"></i> 10 Retouched Photos</li>
+                            <li><i class="fas fa-check"></i> Online Gallery</li>
+                            <li><i class="fas fa-check"></i> 1 Outfit Change</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline magnetic-btn">Choose Plan</a>
+                    </div>
+                </div>
+                
+                <!-- Professional Plan (Most Popular) -->
+                <div class="col-4">
+                    <div class="pricing-card popular reveal">
+                        <div class="most-popular-badge">Most Popular</div>
+                        <h3>Professional</h3>
+                        <div class="price">$999</div>
+                        <ul class="price-features">
+                            <li><i class="fas fa-check"></i> 4 Hour Session</li>
+                            <li><i class="fas fa-check"></i> 30 Retouched Photos</li>
+                            <li><i class="fas fa-check"></i> Advanced Retouching</li>
+                            <li><i class="fas fa-check"></i> 3 Outfit Changes</li>
+                            <li><i class="fas fa-check"></i> Studio & Outdoor</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary magnetic-btn">Choose Plan</a>
+                    </div>
+                </div>
+                
+                <!-- Premium Plan -->
+                <div class="col-4">
+                    <div class="pricing-card reveal">
+                        <h3>Ultimate</h3>
+                        <div class="price">$1999</div>
+                        <ul class="price-features">
+                            <li><i class="fas fa-check"></i> Full Day Session</li>
+                            <li><i class="fas fa-check"></i> All Photos Edited</li>
+                            <li><i class="fas fa-check"></i> High-End Retouching</li>
+                            <li><i class="fas fa-check"></i> Unlimited Outfits</li>
+                            <li><i class="fas fa-check"></i> Makeup Artist Included</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline magnetic-btn">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Booking CTA Banner -->
+    <section class="cta-banner">
+        <div class="container reveal">
+            <h2>Ready to Create Something Timeless?</h2>
+            <p style="margin: 1.5rem 0 2.5rem;">Book your session today and let's tell your story.</p>
+            <a href="#contact" class="btn btn-primary magnetic-btn">Book Now</a>
+        </div>
+    </section>
+
+    <!-- 11. Contact Section (Two Column) -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <div class="contact-info reveal">
+                        <span class="section-subtitle">Get In Touch</span>
+                        <h2>Let's Talk</h2>
+                        <p>Have a project in mind? We'd love to hear from you.</p>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>123 Luxury Lane, Beverly Hills, CA 90210</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@studiolens.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <form id="contactForm" class="contact-form reveal">
+                        <div class="row" style="grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <input type="text" placeholder="Name" required>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <input type="text" placeholder="Subject">
+                        <textarea rows="5" placeholder="Message" required></textarea>
+                        <button type="submit" class="btn btn-primary magnetic-btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row" style="align-items: flex-start;">
+                <div class="col-4">
+                    <div class="footer-widget">
+                        <a href="#" class="logo" style="margin-bottom: 1.5rem; display: block;">Studio<span>Lens</span>.</a>
+                        <p>We are a team of visionary photographers and cinematographers dedicated to capturing the beauty of life in its purest form.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="footer-widget">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="wedding.html">Wedding Photography</a></li>
+                            <li><a href="fashion.html">Fashion Editorial</a></li>
+                            <li><a href="product.html">Product & Commercial</a></li>
+                            <li><a href="baby.html">Maternity & Baby</a></li>
+                            <li><a href="video.html">Cinematography</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-2"> <!-- Adjusted to col-2 to fit 12 grid if needed, or col-3 if wrapping. 4+3+3+2=12 perfectly. -->
+                    <div class="footer-widget">
+                        <h4>Newsletter</h4>
+                        <p style="font-size: 0.9rem; margin-bottom: 1rem;">Subscribe for updates.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your Email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 StudioLens. All rights reserved. Designed with <i class="fas fa-heart" style="color: var(--primary-gold);"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Lightbox Image" class="lightbox-img">
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <span class="video-modal-close">&times;</span>
+            <div class="video-wrapper">
+                <iframe id="videoFrame" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

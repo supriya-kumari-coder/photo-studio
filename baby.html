@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby & Maternity | StudioLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    
+    <div class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Studio<span>Lens</span>.</a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#services" class="nav-link active">Services</a></li>
+                <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="height: 60vh; min-height: 500px;">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=2000" alt="Baby Hero">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-8">
+                    <div class="hero-content">
+                        <span class="section-subtitle" style="color: var(--accent-gold);">Service</span>
+                        <h1>Baby & Maternity</h1>
+                        <p>Gentle, timeless portraits celebrating new life and the miracle of motherhood.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Gallery</span>
+                <h2>New Beginnings</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=800" alt="Baby 1">
+                    <div class="gallery-overlay"><h4>Newborn Sleep</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=800" alt="Baby 2">
+                    <div class="gallery-overlay"><h4>First Smile</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1544126566-4756b499843a?q=80&w=800" alt="Baby 3">
+                    <div class="gallery-overlay"><h4>Maternity Glow</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1510154221590-ff63e90a136f?q=80&w=800" alt="Baby 4">
+                    <div class="gallery-overlay"><h4>Family Love</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=800" alt="Baby 5"> <!-- Duplicate for grid fill, change in prod -->
+                    <div class="gallery-overlay"><h4>Tiny Toes</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=800" alt="Baby 6"> <!-- Duplicate for grid fill, change in prod -->
+                    <div class="gallery-overlay"><h4>Pure Joy</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container reveal">
+            <h2>Cherish These Moments</h2>
+            <p style="margin: 1.5rem 0 2.5rem;">They grow up so fast. Capture the memories today.</p>
+            <a href="index.html#contact" class="btn btn-primary magnetic-btn">Book Session</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 StudioLens. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Lightbox Image" class="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
